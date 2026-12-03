@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testing &amp; Validation — Naman Vora</title>
+<meta name="description" content="Physical vehicle testing, instrumentation and data acquisition projects by Naman Vora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-mark"><span class="box">NV</span> Naman Vora</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="experience.html">Positions of Responsibility</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span></button>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; <a href="projects.html">Projects</a> &nbsp;/&nbsp; Domain 04</div>
+    <h1>Testing &amp; Validation</h1>
+  </div>
+</header>
+
+<main class="projects-stack">
+
+    <!-- PROJECT 1 -->
+    <article class="proj">
+      <div class="proj-banner">
+        <div class="wrap">
+          <h2>Suspension Characterization on a Four-Post Shaker</h2>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="proj-meta">
+          <div class="pb-index">01</div>
+          <div>
+            <div class="proj-sub">BMW 530xi · Siemens SCADAS, Simcenter Testlab, MATLAB</div>
+            <div class="tags">
+              <span class="tag-chip">Siemens SCADAS</span>
+              <span class="tag-chip">Simcenter Testlab</span>
+              <span class="tag-chip">MATLAB</span>
+              <span class="tag-chip">Accelerometers</span>
+              <span class="tag-chip">Modal Analysis</span>
+              <span class="tag-chip">FRF / PSD</span>
+            </div>
+          </div>
+        </div>
+        <div class="cao">
+          <div class="cao-block">
+            <div class="cao-label">CHALLENGE</div>
+            <div class="cao-text">
+              <ul>
+                <li>Characterize how a BMW 530xi suspension responds to controlled road excitation on a four-post shaker</li>
+                <li>Capture synchronized motion data from the sprung mass, unsprung mass and CG across six test runs</li>
+                <li>Identify body and wheel-hop resonances, heave, pitch and roll modes, and ride isolation on rough roads</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cao-block">
+            <div class="cao-label">APPROACH</div>
+            <div class="cao-text">
+              <ul>
+                <li>Instrumented each corner (pad, wheel, body) with piezo accelerometers, plus a DC accelerometer and a 3-axis gyro at the CG</li>
+                <li>Calibrated sensors and logged at 1024 Hz on trigger-synced Siemens SCADAS units in Simcenter Testlab</li>
+                <li>Ran 1–25 Hz corner sweeps, 1–10 Hz heave, pitch and roll sweeps, and a cobblestone profile, then built FRFs, coherence, spectrograms and PSDs in MATLAB</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cao-block">
+            <div class="cao-label">OUTCOME</div>
+            <div class="cao-text">
+              <ul>
+                <li>Found body resonance at 2.25 Hz (front) and 2.5 Hz (rear), and rear wheel hop at 14.5 Hz</li>
+                <li>Identified vehicle modes: heave 1.75 Hz, pitch 1.25 Hz, roll 1.75 Hz</li>
+                <li>Measured about 38 times less body motion than wheel motion at wheel hop, and about 30 times lower CG acceleration than road input on cobblestone</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-figures">
+          <figure>
+            <img src="assets/shaker-bmw-setup.jpg" alt="BMW 530xi positioned on a four-post shaker rig with instrumentation cabling and data acquisition laptops">
+            <figcaption>BMW 530xi on the four-post shaker, instrumented and cabled to the SCADAS acquisition units.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/shaker-corner-instrumentation.jpg" alt="Close-up of a wheel corner showing accelerometers taped to the body and wheel above the shaker pad">
+            <figcaption>Corner instrumentation — pad, wheel and body accelerometers mounted to separate sprung from unsprung motion.</figcaption>
+          </figure>
+        </div>
+        <div class="proj-figures single">
+          <figure>
+            <img src="assets/shaker-mode-frf.jpg" alt="Three stacked frequency response plots showing heave peaking at 1.75 Hz, pitch at 1.25 Hz and roll at 1.75 Hz with coherence overlaid">
+            <figcaption>Heave, pitch and roll frequency response with coherence overlaid — peaks at 1.75, 1.25 and 1.75 Hz respectively.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 2 -->
+    <article class="proj">
+      <div class="proj-banner">
+        <div class="wrap">
+          <h2>Modal Characterization via Roving-Hammer Impact Testing</h2>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="proj-meta">
+          <div class="pb-index">02</div>
+          <div>
+            <div class="proj-sub">Acrylic (PMMA) plate · Siemens SCADAS, Simcenter Testlab · Experimental Modal Analysis</div>
+            <div class="tags">
+              <span class="tag-chip">Siemens SCADAS</span>
+              <span class="tag-chip">Simcenter Testlab</span>
+              <span class="tag-chip">Impact Hammer</span>
+              <span class="tag-chip">Time MDOF</span>
+              <span class="tag-chip">MAC Validation</span>
+              <span class="tag-chip">Half-Power Damping</span>
+            </div>
+          </div>
+        </div>
+        <div class="cao">
+          <div class="cao-block">
+            <div class="cao-label">CHALLENGE</div>
+            <div class="cao-text">
+              <ul>
+                <li>Find the natural frequencies, mode shapes and damping of an acrylic (PMMA) plate through experimental modal analysis</li>
+                <li>Collect clean impact data across a 45-node grid without double hits, clipping or noise distorting the FRFs</li>
+                <li>Check the test results against theory and confirm the identified modes are distinct</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cao-block">
+            <div class="cao-label">APPROACH</div>
+            <div class="cao-text">
+              <ul>
+                <li>Mounted two piezo accelerometers and used a roving impulse hammer, logging through a Siemens SCADAS in Simcenter Testlab (3200 Hz bandwidth, under 1 Hz resolution, 3 averages per node)</li>
+                <li>Calibrated the accelerometers on a shaker, ranged the channels to avoid overload and rejected double impacts</li>
+                <li>Extracted poles with Time MDOF stabilization (60–1000 Hz), validated the modes with MAC and reciprocity, and calculated damping with the half-power method</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cao-block">
+            <div class="cao-label">RESULT</div>
+            <div class="cao-text">
+              <ul>
+                <li>Identified 3 rigid-body modes (13.7, 22.3 and 38.7 Hz) and 5 elastic modes, including first torsion at 193.7 Hz and first length bending at 198.6 Hz</li>
+                <li>Measured 3.3% damping on the first bending mode, and compared the results with natural frequencies calculated from Blevins plate theory</li>
+                <li>MAC off-diagonal values stayed below 10%, confirming distinct modes, which confirmed the plate behaves linearly</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-figures single">
+          <figure>
+            <img src="assets/modal-stabilization.jpg" alt="Time MDOF stabilization diagram over 60 to 1000 Hz with eight identified poles listed beside the summed frequency response">
+            <figcaption>Time MDOF stabilization over the 60–1000 Hz band — eight stable poles extracted against the summed FRF.</figcaption>
+          </figure>
+        </div>
+        <div class="proj-figures">
+          <figure>
+            <img src="assets/modal-mode-shape.jpg" alt="Three-dimensional animated mode shape of the plate at 198.58 Hz showing first length bending against the undeformed outline">
+            <figcaption>Mode 5 at 198.58 Hz, 3.21% damping — first length bending, shown against the undeformed grid.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/modal-input-psd.jpg" alt="Power spectral density of the hammer input force rolling off smoothly across the measurement bandwidth">
+            <figcaption>Input-force PSD from the impulse hammer, confirming the excitation stayed flat enough across the band of interest.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <div class="wrap">
+      <div class="page-nav">
+      <a href="modeling-controls.html">← Modeling &amp; Controls</a>
+      <a href="projects.html">All projects →</a>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <h2>Let's build something precise.</h2>
+        <p>Open to full-time and internship opportunities in mechanical design, manufacturing engineering, and quality — automotive or adjacent industries.</p>
+      </div>
+      <div class="footer-contacts">
+        <a href="mailto:namanv@clemson.edu">✉ &nbsp; namanv@clemson.edu</a>
+        <a href="tel:+18643258998">☎ &nbsp; +1 (864) 325-8998</a>
+        <a href="https://www.linkedin.com/in/namanparasvora/" target="_blank" rel="noopener">in &nbsp; linkedin.com/in/namanparasvora</a>
+        <a href="https://github.com/namanvora07" target="_blank" rel="noopener">⌥ &nbsp; github.com/namanvora07</a>
+      </div>
+    </div>
+    <div class="title-block">
+      <div><b>DRAWN BY</b>Naman Paras Vora</div>
+      <div><b>LOCATION</b>Greenville, SC</div>
+      <div><b>DOMAIN</b>Testing &amp; Validation</div>
+      <div><b>REV</b>2026.3</div>
+      <div><b>SHEET</b>6 OF 9</div>
+    </div>
+    <div class="copyright">© 2026 Naman Vora</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

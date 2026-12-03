@@ -11,6 +11,7 @@ projects.html                → hub with the 3 domain cards
   design-simulation.html     → Domain 01 projects
   manufacturing-quality.html → Domain 02 projects
   modeling-controls.html     → Domain 03 projects
+  testing-validation.html    → Domain 04 projects
 experience.html              → positions of responsibility
 education.html               → education
 skills.html                  → technical skills + publication
